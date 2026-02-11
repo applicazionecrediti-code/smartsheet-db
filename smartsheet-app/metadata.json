@@ -1,0 +1,5 @@
+{
+  "name": "SmartSheets Database App",
+  "description": "Una moderna web app database con interfaccia spreadsheet, maschera di input intelligente e query potenziate dall'IA di Gemini.",
+  "requestFramePermissions": []
+}
